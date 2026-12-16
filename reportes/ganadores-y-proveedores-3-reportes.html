@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ganadores y proveedores · 3 reportes</title>
+<meta name="claude:search" content="Comparación de tres reportes de guías de transporte de Effi en Colombia: productos ganadores con su efectividad de entrega contraentrega y clasificación de proveedores de dropshipping en catálogo abierto, concentrado o probable marca propia. Tablas y tarjetas sobre fondo azul cielo, al estilo de un boletín de resultados.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--mut:light-dark(#4f5f73,#9fb0c4);--sky:light-dark(#4fb3e8,#1d4f73);--skyink:light-dark(#0b2238,#eaf5fd);--soft:light-dark(#eaf5fc,#12253a);--rule:light-dark(#d5e1ea,#23384f);--bar:light-dark(#2b8fcc,#5ab8ee);--ok:light-dark(#1f8a5b,#4fcf92);--mid:light-dark(#b98a00,#e8c04a);--bad:light-dark(#e2620a,#ff8a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4.2vw,46px);font-weight:700}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:600;margin-bottom:6px}
+h3{font-size:19px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 10px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--sky);color:var(--skyink)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.lede{font-size:18px;margin-top:14px;max-width:34em}
+.meta{font-size:14px;opacity:.85;margin-bottom:12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:color-mix(in srgb,var(--skyink) 25%,transparent);border:1px solid color-mix(in srgb,var(--skyink) 25%,transparent)}
+.kpi{background:var(--sky);padding:14px 16px}
+.kpi b{display:block;font:600 clamp(26px,3vw,34px)/1.1 Outfit,sans-serif;white-space:nowrap}
+.kpi span{font-size:13.5px}
+.warn{background:var(--soft);border-left:4px solid var(--bad);padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px 28px}
+.warn h3{grid-column:1/-1;margin:0}.warn div{font-size:15px}.warn strong{display:block}
+.sub{color:var(--mut);font-size:15px;margin-bottom:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,36px)}
+.alt{background:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{display:block;color:var(--mut);font-size:13px}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:600;font-size:13px;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.g{background:var(--ok)}.y{background:var(--mid)}.r{background:var(--bad)}.k{background:var(--mut)}
+.tag{display:inline-block;padding:1px 8px;border-radius:4px;font-size:13px;font-weight:600;border:1px solid currentColor;white-space:nowrap}
+.tA{color:var(--ok)}.tC{color:var(--mid)}.tM{color:var(--bad)}.tS{color:var(--mut)}
+.plist{display:grid;gap:0}
+.plist div{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:10px;padding:8px 0;border-bottom:1px solid var(--rule);font-size:14.5px;align-items:baseline}
+.plist small{display:block;color:var(--mut);font-size:13px}
+.num{font-variant-numeric:tabular-nums;text-align:right;white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px;margin-top:18px}
+.card{border:1px solid var(--rule);padding:16px 18px;border-radius:6px;background:var(--bg)}
+.card b.big{font:600 22px/1.15 Outfit,sans-serif;display:block;margin-bottom:4px}
+.card.risk{border-top:4px solid var(--bad)}.card.win{border-top:4px solid var(--ok)}.card.mid{border-top:4px solid var(--mid)}
+.card p{font-size:15px;margin:0}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+ol.recs{margin:14px 0 0;padding-left:1.3em;display:grid;gap:12px}
+footer{font-size:13.5px;color:var(--mut)}
+@media(max-width:1000px){.three{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero .in,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}}
+</style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <div class="meta">3 reportes de guías de Effi · 30 nov, 4 dic y 15 dic · solo Colombia</div>
+      <h1>Casi todos los ganadores son marca propia de una sola tienda: los que Poba puede vender son pocos</h1>
+      <p class="lede">De 88 proveedores de dropshipping, solo 13 le venden a muchas tiendas, y casi todos son de ropa con talla. Los que sí se pueden pedir y entregan bien: Resveratrol de Vitalcom Group, Boxer Crown de Fares Collective 2 y el shampoo anticanas de Inversiones M&amp;R.</p>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b>75.801</b><span>guías en los 3 reportes</span></div>
+      <div class="kpi"><b>88</b><span>proveedores de dropshipping</span></div>
+      <div class="kpi"><b>47</b><span>probable marca propia</span></div>
+      <div class="kpi"><b>28</b><span>concentrados en una tienda</span></div>
+      <div class="kpi"><b>13</b><span>catálogo abierto</span></div>
+      <div class="kpi"><b>0</b><span>artículos con stock en Effi de Poba</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-bottom:0">
+  <div class="in">
+    <div class="warn">
+      <h3>Qué trae cada reporte</h3>
+      <div><strong>30 nov · 11.308 guías</strong>Solo Coordinadora, guías del 28 al 30 de noviembre. Sin estados de entrega.</div>
+      <div><strong>4 dic · 10.539 guías</strong>Solo guías de dropshipping, todas con proveedor. Sin fecha de creación, recaudo ni estado. Sirve para ver quién le vende a quién.</div>
+      <div><strong>15 dic · 53.954 guías</strong>Todas las transportadoras, guías del 1 y 2 de diciembre, con estados. De aquí sale toda la efectividad.</div>
+      <div><strong>Marca propia es una inferencia</strong>Así se marca un proveedor cuando una sola tienda tiene 90% o más de sus guías. Catálogo abierto: 5 o más tiendas y ninguna pasa de 60%. Hay que confirmarlo con el proveedor.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Los ganadores de las tres semanas, y si Poba puede venderlos</h2>
+    <p class="sub">Productos con volumen en más de un reporte. La efectividad es de lo cerrado en el reporte del 15 de diciembre. Un guion en la columna del 4 dic significa que el producto sale de stock propio, y ese reporte solo trae dropshipping.</p>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Producto</th><th>Proveedor</th><th class="n">30 nov</th><th class="n">4 dic</th><th class="n">15 dic</th><th class="n">Efectividad</th><th class="n">Ticket · flete</th><th>¿Poba?</th></tr></thead>
+      <tbody id="win"></tbody>
+    </table></div>
+    <p class="note">"Calvin Klein" en los boxers de La Fábrica del Boxer es una marca registrada: si no son originales, es riesgo legal y queda fuera aunque entregue 87%.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in">
+    <h2>Proveedores: abiertos, concentrados y marca propia</h2>
+    <p class="sub">Proveedores con 100 o más guías en los tres reportes. Efectividad COD del reporte del 15 de diciembre.</p>
+    <div class="three">
+      <div><h3><span class="tag tA">Catálogo abierto</span></h3><p class="sub">5 o más tiendas y ninguna pasa de 60%. Poba puede pedir acceso.</p><div class="plist" id="pA"></div></div>
+      <div><h3><span class="tag tC">Concentrado</span></h3><p class="sub">Le vende a 4 tiendas o menos, o una tienda tiene más de 60%. Se puede vender, compitiendo con esa tienda.</p><div class="plist" id="pC"></div></div>
+      <div><h3><span class="tag tM">Probable marca propia</span></h3><p class="sub">Una tienda tiene 90% o más. Casi siempre es su propia marca o un acuerdo de exclusividad.</p><div class="plist" id="pM"></div></div>
+    </div>
+    <p class="note">Además hay marcas que despachan su propio stock sin proveedor y no se pueden revender: Plenara, Provemax (Kit Glitter Drama), Vitly (Flex-A), Capecom (Detox), D&amp;C Global (Calendario y freidora), Naturals Pet's (Limpiador óptico), Inversiones Healthy Latam y Olmo (Ilívit).</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Lo que muestran los patrones</h2>
+    <div class="cards">
+      <div class="card mid"><b class="big">El abierto es casi todo ropa</b><p>11 de los 13 catálogos abiertos son de ropa o calzado con talla. Los otros dos, resina dental y jabón de ganoderma, tienen menos de 50 guías. El scout descarta lo que se devuelve mucho por talla, así que solo pasarían los de mejor efectividad, como Mac Blusas (93,7%).</p></div>
+      <div class="card risk"><b class="big">Que Ganga y sus importadores</b><p>Que Ganga Co es casi el único cliente de Team G6, Digytal, Imporhouse, Stockeado y Denuevoo. Es tecnología exclusiva con 53% a 83% de efectividad. No sirve de modelo.</p></div>
+      <div class="card risk"><b class="big">Prendas Control CO</b><p>Es el proveedor más grande (3.873 guías) y el de las fajas. MA&amp;LU tiene 74% de su volumen y es la única tienda que vende la Shapeflex con abertura. Efectividad de 81,3%.</p></div>
+      <div class="card win"><b class="big">Vitalcom Group</b><p>Le vende a 5 tiendas, aunque Vitalcom tiene 78%. 92,2% de efectividad, el mejor proveedor concentrado con volumen. Es suplemento: hay que verificar el registro Invima.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in cols">
+    <div>
+      <h2>Para Poba</h2>
+      <ol class="recs">
+        <li><b>La faja:</b> si la Faja Invisible Abertura sale de Prendas Control CO, es la misma línea que la Shapeflex de MA&amp;LU, con 85% de efectividad y 1.110 guías en tres reportes. Se vende, pero compitiendo de frente con MA&amp;LU y confirmando cada pedido por WhatsApp.</li>
+        <li><b>Pedir acceso primero a Vitalcom Group</b> (Resveratrol, 94%) y a <b>Inversiones M&amp;R</b> (shampoo anticanas: 0 devoluciones en 70 guías COD, 14 aún sin cierre). En los dos falta verificar el Invima antes de pautar.</li>
+        <li><b>Si se va a vender ropa:</b> Mac Blusas (93,7%) y M. Clothing (89,1%) son los abiertos que mejor entregan.</li>
+        <li><b>No perseguir</b> Plenara, Kit Glitter, Flex-A, Encaje, Hten ni Derma Aclarant: son de una sola tienda y no hay proveedor para Poba.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>Lo que falta para el informe final</h2>
+      <ol class="recs" start="5">
+        <li><b>Stock y costo en Effi:</b> la cuenta de Poba solo tiene el artículo "Flete". Hay que vincular los productos del proveedor para leer el costo de bodega y el stock real.</li>
+        <li><b>Validar en Meta y TikTok</b> los 3 candidatos accesibles: anuncios activos en Colombia con más de 7 días.</li>
+        <li><b>Siguiente reporte:</b> uno con estados, ciudad y fecha para confirmar estos números.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <footer class="in">
+    <p>Fuentes: Reportes de Guías de transporte de Effi del 30/11/2026 15:02, 04/12/2026 16:16 y 15/12/2026 09:12, solo guías de Colombia. Los productos se tomaron del campo "Contenido", sin colores ni tallas. La clasificación de proveedores cuenta las tiendas distintas que despachan cada proveedor en los tres reportes. El stock de Poba se consultó en Effi el 16/12/2026.</p>
+  </footer>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=n=>n===null?'—':n.toLocaleString('es-CO');
+const d1=n=>n.toLocaleString('es-CO',{minimumFractionDigits:1,maximumFractionDigits:1});
+const cls=v=>v>=88?'g':v>=80?'y':'r';
+const TG={A:['tA','Abierto'],C:['tC','Concentrado'],M:['tM','Marca propia'],S:['tS','Stock propio']};
+// producto, tienda, proveedor, tipo, g30, g04, g15, efect, ticket, flete%, poba(g/y/r), texto
+const W=[
+["Resveratrol Freddy Ordóñez","Vitalcom","Vitalcom Group","C",127,250,397,94.0,139900,15.2,"g","Sí: pedir acceso, verificar Invima"],
+["Shampoo anticanas Dye Hair x3","Horus Tienda Virtual","Inversiones M&R","C",7,78,70,100,79900,25.4,"g","Sí: verificar Invima"],
+["Boxer Crown","Insigna Trend","Fares Collective 2","A",0,230,125,90.4,149900,15.8,"y","Sí, pero tiene talla"],
+["Blusa Comfy","Void Moda","Prov Master","C",28,180,202,90.4,99900,20.3,"y","Posible, tiene talla"],
+["Faja Shapeflex con abertura","MA&LU","Prendas Control CO","C",251,465,394,85.0,99900,20.3,"y","La línea de Poba: confirmar cada COD"],
+["Encaje","Elegida","Elegida","M",1,507,243,92.5,113900,16.2,"r","No: marca propia"],
+["Hten","Ecom Legacy","Vital Boost","M",43,184,183,88.4,89900,21.0,"r","No: marca propia"],
+["Derma Aclarant","Piel Latina","Derma Latam","M",0,162,213,88.2,66800,20.0,"r","No: marca propia"],
+["Flex-A","Vitly","—","S",3,null,206,95.1,139900,12.5,"r","No: stock propio"],
+["Kit Glitter Drama","Provemax","—","S",26,null,547,92.1,98900,21.3,"r","No: stock propio"],
+["Detox 15 días","Capecom","—","S",91,null,165,92.9,89990,20.1,"r","No: stock propio"],
+["Freidora 12 L","D&C Global","—","S",64,null,109,90.0,208800,13.0,"r","No: stock propio"],
+["Plenara Hydra","Plenara","—","S",894,null,33,null,198000,null,"r","No: y casi desapareció"],
+["Drenaje linfático","Aliesta Escalona","Línea Verde","C",80,1050,953,83.4,89900,20.2,"r","Evitar: 83%"],
+["Pijama","Proveemoda","Prov Master","C",105,92,166,68.9,129900,17.4,"r","Evitar: 69%"],
+["Cámara de acción 8K","Que Ganga","Team G6","M",0,93,103,59.0,159900,12.1,"r","Evitar: 59%"],
+["Vitaldrops Amua","Aliesta Escalona","Unmerco","C",11,257,205,57.4,79900,23.3,"r","Evitar: 57%"]];
+document.getElementById('win').innerHTML=W.map(w=>`<tr><td><b>${esc(w[0])}</b><small>${esc(w[1])}</small></td><td>${esc(w[2])}<small><span class="tag ${TG[w[3]][0]}">${TG[w[3]][1]}</span></small></td><td class="n">${f(w[4])}</td><td class="n">${f(w[5])}</td><td class="n">${f(w[6])}</td><td class="n">${w[7]===null?'—':`<span class="pill ${cls(w[7])}">${d1(w[7])}%</span>`}</td><td class="n">$${f(w[8])}<small>${w[9]===null?'':d1(w[9])+'% flete'}</small></td><td><span class="pill ${w[10]}">${esc(w[11])}</span></td></tr>`).join('');
+// proveedor, guias, tiendas, % top, top tienda, efect, productos
+const PA=[["Fares Collective 2",1046,19,18,"Lusso Wear",87.8,"Boxer Crown, blusas"],["Mathisesports",776,15,36,"Vuzuwear",86.7,"Bermudas cargo"],["Haney",520,12,36,"Laylastore",80.6,"Bodys, enterizos"],["Confecciones Mayro's",480,8,51,"MA&LU",88.7,"Joggers, cargo"],["Year Distribuciones Milu",477,18,22,"Lux store",79.5,"Joggers"],["Muy Bonitha",429,11,26,"Jada Elim",84.2,"Buzos, blusas"],["M. Clothing",369,6,34,"Macaaré",89.1,"Jeans bota recta"],["Fares Collective",208,10,31,"Modeluxe",83.3,"Panty faja, bodys"],["Mac Blusas y Apliques",203,5,46,"Grupo Ramírez Zapata",93.7,"Blusas"],["Rivers",135,5,36,"Store Online 57",80.4,"Palazzos"]];
+const PC=[["Prendas Control CO",3873,4,74,"MA&LU",81.3,"Fajas"],["Distribuidora Línea Verde",2822,7,65,"Aliesta Escalona",77.5,"Drenaje, Shilajit"],["Prov Master",1346,3,52,"Void Moda",81.3,"Blusa Comfy, Pijama"],["Vitalcom Group",1067,5,78,"Vitalcom",92.2,"Resveratrol"],["Unmerco",978,5,61,"Kaleth Benjumea",66.0,"Vitaldrops, Aguaje"],["Inversiones M&R",533,4,53,"Horus",91.1,"Shampoo anticanas, Vitaldrops"],["La Fábrica del Boxer",291,3,86,"Vensso",87.7,"Boxers \"Calvin Klein\""],["Cosméticos y Skin Care",209,4,45,"Ecormmerce Global",90.5,"Calendario, mini perfumes"],["Quality",193,5,65,"JP&M Technology",91.8,"Oxímetro, tensiómetro"]];
+const PM=[["Elegida",945,1,100,"Elegida",93.0,"Encaje, panties"],["Team G6",603,2,98,"Que Ganga",63.5,"Cámara 8K, láser"],["Ideo Team Ecommerce",565,1,100,"Ideo Team Tienda",90.2,"Eliminador de callos"],["Derma Latam",452,2,98,"Piel Latina",88.6,"Derma Aclarant"],["Vital Boost",414,1,100,"Ecom Legacy",88.5,"Hten, Higdex"],["Grupo Belora",363,1,100,"La Virgen Arte",81.6,"Rosarios, adviento"],["Vēla",275,1,100,"Masters Online",83.9,"Shorts"],["Neko Jackets",180,1,100,"Daynos Sport",85.7,"Cortavientos"],["Digytal Colombia Online",170,1,100,"Que Ganga",81.1,"Parlante"],["Bertime",167,1,100,"K Group",82.7,"Camiseta deportiva"],["Stockeado",103,1,100,"Que Ganga",53.1,"Nivel láser"]];
+const L=a=>a.map(p=>`<div><span><b>${esc(p[0])}</b><small>${esc(p[6])} · ${p[2]} ${p[2]===1?'tienda':'tiendas'} · ${p[3]}% ${esc(p[4])}</small></span><span class="num">${f(p[1])}</span><span class="num"><span class="pill ${cls(p[5])}">${d1(p[5])}%</span></span></div>`).join('');
+document.getElementById('pA').innerHTML=L(PA);document.getElementById('pC').innerHTML=L(PC);document.getElementById('pM').innerHTML=L(PM);
+}
+</script>
+</body></html>
