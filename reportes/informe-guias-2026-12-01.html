@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Informe Guías 1–2 dic</title>
+<meta name="claude:search" content="Informe semanal de guías de transporte de Effi en Colombia con efectividad de entrega contraentrega por transportadora, producto y proveedor. Compara la semana con el informe anterior de Coordinadora y califica los productos candidatos. Boletín de resultados con banda azul cielo, rankings en barras y tarjetas de ganadores y riesgos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1726);--ink:light-dark(#10223a,#e8eef6);--mut:light-dark(#4f5f73,#9fb0c4);--sky:light-dark(#4fb3e8,#1d4f73);--skyink:light-dark(#0b2238,#eaf5fd);--soft:light-dark(#eaf5fc,#12253a);--rule:light-dark(#d5e1ea,#23384f);--bar:light-dark(#2b8fcc,#5ab8ee);--ok:light-dark(#1f8a5b,#4fcf92);--mid:light-dark(#b98a00,#e8c04a);--bad:light-dark(#e2620a,#ff8a3a);--pen:light-dark(#c9d6e0,#2c4560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(30px,4.2vw,48px);font-weight:700}
+h2{font-size:clamp(22px,2.6vw,30px);font-weight:600;margin-bottom:6px}
+h3{font-size:19px;font-weight:600;margin-bottom:6px}
+p{margin:0 0 10px}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.hero{background:var(--sky);color:var(--skyink)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:end}
+.lede{font-size:18px;margin-top:14px;max-width:34em}
+.meta{font-size:14px;opacity:.85;margin-bottom:12px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:1px;background:color-mix(in srgb,var(--skyink) 25%,transparent);border:1px solid color-mix(in srgb,var(--skyink) 25%,transparent)}
+.kpi{background:var(--sky);padding:14px 16px}
+.kpi b{display:block;font:600 clamp(26px,3vw,34px)/1.1 Outfit,sans-serif;white-space:nowrap}
+.kpi span{font-size:13.5px}
+.warn{background:var(--soft);border-left:4px solid var(--bad);padding:16px 18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:12px 28px}
+.warn h3{grid-column:1/-1;margin:0}
+.warn div{font-size:15px}.warn strong{display:block}
+.sub{color:var(--mut);font-size:15px;margin-bottom:14px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.grid2{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(24px,4vw,48px)}
+.alt{background:var(--soft)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:13px;color:var(--mut);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td small{display:block;color:var(--mut);font-size:13px}
+.pill{display:inline-block;padding:1px 8px;border-radius:10px;font-weight:600;font-size:13px;color:#fff;font-variant-numeric:tabular-nums;white-space:nowrap}
+.g{background:var(--ok)}.y{background:var(--mid)}.r{background:var(--bad)}.k{background:var(--mut)}
+.up{color:var(--bad);font-weight:600}.dn{color:var(--ok);font-weight:600}
+.bars{display:grid;gap:8px}
+.bars .row{display:grid;grid-template-columns:minmax(7em,12em) minmax(0,1fr) 4.2em;gap:10px;align-items:center;font-size:14px}
+.bars .row small{display:block;color:var(--mut);font-size:13px}
+.trk{display:flex;height:18px;border-radius:2px;overflow:hidden;background:var(--pen)}
+.trk i{display:block;height:100%}
+.trk .e{background:var(--bar)}.trk .d{background:var(--bad)}
+.legend{font-size:13px;color:var(--mut);margin-top:10px;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:center}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:4px}
+.note{font-size:14px;color:var(--mut);margin-top:12px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:16px;margin-top:18px}
+.card{border:1px solid var(--rule);padding:16px 18px;border-radius:6px;background:var(--bg)}
+.card b.big{font:600 24px/1.15 Outfit,sans-serif;display:block;margin-bottom:4px}
+.card.risk{border-top:4px solid var(--bad)}.card.win{border-top:4px solid var(--ok)}
+.card p{font-size:15px;margin:0}
+ol.recs{margin:14px 0 0;padding-left:1.3em;display:grid;gap:12px}
+footer{font-size:13.5px;color:var(--mut)}
+@media(max-width:900px){.hero .in,.cols,.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;color:var(--mut)}.stack td:empty{display:none}.bars .row{grid-template-columns:minmax(0,1fr) 3.8em}.bars .trk{grid-column:1/-1;grid-row:2}}
+</style></head><body>
+
+<section class="band hero">
+  <div class="in">
+    <div>
+      <div class="meta">Todas las transportadoras · guías creadas mar 1/12 00:00 al mié 2/12 17:52 · estados al 15/12 · 809 empresas en Colombia</div>
+      <h1>Ya hay estados: 87 de cada 100 COD cerrados se entregan, y las fajas confirmaron el riesgo</h1>
+      <p class="lede">Primera semana con devoluciones reales. Resveratrol se confirma como ganador (93%); fajas MA&amp;LU, Pijama y los suplementos de $79.900 quedan por debajo de 80%. Plenara, el líder de la semana pasada, casi desaparece.</p>
+    </div>
+    <div class="kpis">
+      <div class="kpi"><b>53.954</b><span>guías Colombia</span></div>
+      <div class="kpi"><b>68,0%</b><span>con recaudo (COD)</span></div>
+      <div class="kpi"><b>87,2%</b><span>efectividad COD cerrada</span></div>
+      <div class="kpi"><b>22,7%</b><span>COD aún sin cierre</span></div>
+      <div class="kpi"><b>$448 M</b><span>recaudo devuelto</span></div>
+      <div class="kpi"><b>$71,7 M</b><span>flete de ida perdido</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" style="padding-bottom:0">
+  <div class="in">
+    <div class="warn">
+      <h3>Cómo leer las cifras</h3>
+      <div><strong>Efectividad</strong>Entregadas ÷ (entregadas + devueltas), solo guías COD de transportadoras con rastreo. Entregada = liquidada con recaudo; devuelta = liquidación de devolución o guía de retorno.</div>
+      <div><strong>Pendientes</strong>7.471 COD (22,7%) no tienen estado final ni liquidación. Si todas terminaran devueltas, la efectividad bajaría a 67%: la cifra real queda entre las dos.</div>
+      <div><strong>Mensajería propia</strong>6.085 guías (11%) de mensajeros locales no traen estado y no entran en la efectividad.</div>
+      <div><strong>Sigue faltando</strong>Ciudad y departamento de destino. No se puede saber dónde se devuelve más.</div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in">
+    <h2>Contra la semana pasada: mismo ritmo, más empresas en Coordinadora</h2>
+    <p class="sub">Para comparar igual con igual se toma solo Coordinadora, la única transportadora del informe anterior. Las ventanas son distintas (sáb–lun contra mar–mié), ambas de unas 44 horas.</p>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Coordinadora</th><th class="n">28–30 nov</th><th class="n">1–2 dic</th><th class="n">Cambio</th></tr></thead>
+      <tbody id="cmp"></tbody>
+    </table></div>
+    <p class="note">El archivo nuevo trae además Inter Rapidísimo, Envía, Servientrega, Domina y TCC, y guías de Ecuador, Guatemala, República Dominicana y Costa Rica. Coordinadora es 24% del volumen de Colombia.</p>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in">
+    <h2>Los candidatos de la semana pasada, ya con devoluciones</h2>
+    <p class="sub">Lo que dijimos el 30/11 contra lo que pasó con las guías del 1 y 2 de diciembre (COD, todas las transportadoras).</p>
+    <div class="scroll"><table class="stack">
+      <thead><tr><th>Producto</th><th>Dijimos</th><th class="n">Guías COD</th><th class="n">Efectividad</th><th class="n">Pendiente</th><th>Veredicto</th></tr></thead>
+      <tbody id="ver"></tbody>
+    </table></div>
+    <p class="note">Plenara Hydra pasó de 894 guías en Coordinadora a 33 en total, casi todas por Domina. No sabemos si bajó la venta o si despacha por otra cuenta; no se puede evaluar.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in grid2">
+    <div>
+      <h2>Productos con volumen: quién entrega y quién no</h2>
+      <p class="sub">Productos con 80 o más guías COD. Barra azul: entregadas; naranja: devueltas; gris: sin cierre.</p>
+      <div class="bars" id="prod"></div>
+      <div class="legend"><span><i class="sw" style="background:var(--bar)"></i>Entregada</span><span><i class="sw" style="background:var(--bad)"></i>Devuelta</span><span><i class="sw" style="background:var(--pen)"></i>Sin cierre</span><span>Cifra: efectividad de lo cerrado</span></div>
+    </div>
+    <div>
+      <h2>Inter mueve 42% del volumen con la peor efectividad</h2>
+      <p class="sub">Efectividad COD por transportadora.</p>
+      <div class="bars" id="car"></div>
+      <p class="note">Domina sale con 99%, pero son 867 guías con 26% sin cierre y mucho producto de una sola tienda: no es comparable todavía. La modalidad Efficommerce entrega 1,4 a 2,5 puntos más que Effi en Coordinadora y Envía.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in">
+    <h2>Ganadores nuevos y fugas de dinero</h2>
+    <p class="sub">Ganador = 90% o más de efectividad, volumen y flete por debajo de 22% del ticket. Fuga = menos de 70%.</p>
+    <div class="cards">
+      <div class="card win"><b class="big">Resveratrol Freddy Ordóñez</b><p>Vitalcom. 411 guías COD, 93% de efectividad, ticket $139.900, flete 15%, 2,1 unidades por guía. Disponible como proveedor de dropshipping.</p></div>
+      <div class="card win"><b class="big">Flex-A</b><p>Vitly. 204 guías, 95% de efectividad, ticket $139.900 y flete de 12,5%: el mejor balance del archivo.</p></div>
+      <div class="card win"><b class="big">Kit Glitter Drama</b><p>Provemax. 337 guías, 92% y solo 6% sin cierre. El flete pesa 21%: subir a combo de 2.</p></div>
+      <div class="card win"><b class="big">Encaje y packs de jeans</b><p>Encaje de Elegida: 92,5% con 3,6 unidades por guía. Pack x3 jeans DSL: 90–92% y flete de 10%.</p></div>
+      <div class="card risk"><b class="big">Vitaldrops y Shilajit</b><p>Vitaldrops Amua 57%, Vitaldrops 66%, Shilajit Ultra Potency 55%. Ticket de $79.900 y hasta 47% sin cierre.</p></div>
+      <div class="card risk"><b class="big">Cámara de acción 8K</b><p>Que Ganga. 103 guías y 59% de efectividad: 25 devueltas por 36 entregadas.</p></div>
+      <div class="card risk"><b class="big">Drenaje linfático</b><p>El producto con más guías (930) entrega 83%: 117 devoluciones y flete de 20% del ticket.</p></div>
+      <div class="card risk"><b class="big">$448 M</b><p>Recaudo que volvió a bodega y $71,7 M de flete de ida pagado sin venta, solo en 41 horas de guías.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="in cols">
+    <div>
+      <h2>Proveedores de dropshipping: 5 puntos menos</h2>
+      <p class="sub">Las guías con proveedor entregan 83,2% contra 88,7% del stock propio. Proveedores con 150 o más guías COD.</p>
+      <div class="scroll"><table class="stack">
+        <thead><tr><th>Proveedor</th><th class="n">Guías</th><th class="n">Efect.</th><th>Producto principal</th></tr></thead>
+        <tbody id="prov"></tbody>
+      </table></div>
+    </div>
+    <div>
+      <h2>Qué predice una devolución</h2>
+      <p class="sub">Efectividad COD por rango.</p>
+      <h3>Ticket</h3>
+      <div class="bars" id="tk"></div>
+      <p class="note">El ticket pesa poco (86% a 89%). El flete como % del ticket tampoco cambia la tasa, pero sí lo que cuesta cada devolución. Lo que más separa es el producto y el proveedor.</p>
+      <h3 style="margin-top:18px">Otros países en el archivo</h3>
+      <div class="bars" id="pais"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band alt">
+  <div class="in cols">
+    <div>
+      <h2>Para el scout de Poba</h2>
+      <ol class="recs">
+        <li><b>Filtro nuevo:</b> solo pasan a prueba productos con 88% o más de efectividad en este reporte. Hoy cumplen Resveratrol (Vitalcom), Flex-A, Kit Glitter Drama, Encaje (Elegida), Cachetero levanta cola, Nutri Rizos y los packs de jeans.</li>
+        <li><b>Fuera de la lista:</b> fajas de Prendas Control CO, Vitaldrops (Unmerco), Shilajit y Drenaje linfático (Línea Verde), tecnología de Team G6 y Pijama de Proveemoda.</li>
+        <li><b>CPA:</b> calcular el CPA máximo con la efectividad del producto, no con un 85% general. A 76% (Faja Bella Shape) cada venta despachada carga más del doble de devoluciones que a 88%.</li>
+      </ol>
+    </div>
+    <div>
+      <h2>Para bajar devoluciones</h2>
+      <ol class="recs" start="4">
+        <li><b>Preferir Coordinadora o TCC</b> sobre Inter en productos COD de ticket bajo: 5 a 8 puntos más de efectividad.</li>
+        <li><b>Confirmar cada COD</b> por WhatsApp antes de despachar, empezando por fajas, suplementos de $79.900 y tecnología.</li>
+        <li><b>Seguir empujando el prepago:</b> las guías sin recaudo se entregan 99,2%. Addi, Mercado Pago, Bold, Wompi y Sistecrédito ya aparecen en las notas.</li>
+        <li><b>Calendario Xoxoland:</b> 80,6% y estacional. Cortar la pauta antes del 20 de diciembre.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <footer class="in">
+    <h3 style="color:var(--ink)">Siguiente paso</h3>
+    <p>Volver a descargar este mismo reporte en una semana para cerrar el 22,7% pendiente, e incluir ciudad y departamento de destino. El próximo informe compara contra este en efectividad por producto.</p>
+    <p>Fuente: Reporte de Guías de transporte de Effi, 15/12/2026 09:12, 65.427 guías (53.954 de Colombia). Comparación: informe anterior de Coordinadora del 30/11/2026. Productos tomados del campo "Contenido", sin colores ni tallas; 27,7% de las guías trae contenido genérico y no se atribuye a un producto.</p>
+  </footer>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const f=n=>n.toLocaleString('es-CO');
+const d1=n=>n.toLocaleString('es-CO',{minimumFractionDigits:1,maximumFractionDigits:1});
+const cls=v=>v>=88?'g':v>=80?'y':'r';
+const C=[["Guías",11308,12913,""],["Empresas",276,328,""],["% COD",70.6,68.4,"%"],["Recaudo (millones)",1199,1304,"$"],["Flete total (millones)",233.8,270.3,"$"],["Flete / ticket COD (mediana)",16,16.2,"%"],["Guías sin número",239,237,""],["Contenido genérico",20,25.4,"%"]];
+document.getElementById('cmp').innerHTML=C.map(([k,a,b,u])=>{const fm=v=>u==='$'?'$'+f(v)+' M':u==='%'?d1(v)+'%':f(v);const ch=u==='%'?(b-a).toFixed(1).replace('.',',')+' pts':((b/a-1)*100).toFixed(0)+'%';return `<tr><td>${esc(k)}</td><td class="n">${fm(a)}</td><td class="n">${fm(b)}</td><td class="n">${(b>=a?'+':'')+ch}</td></tr>`}).join('');
+const V=[["Resveratrol Freddy Ordóñez","Vigilar flete 15%",411,93.2,17.5,"Ganador confirmado","g"],["Limpiador óptico","Riesgo: flete 35,6%",80,98.6,7.5,"Riesgo no se dio: entrega casi todo","g"],["Detox 15 días","Riesgo: flete 20%",160,93.1,36.9,"Bien, pero falta cerrar 37%","y"],["T-shirt Dublin","Combo por defecto",137,86.7,12.4,"En el promedio","y"],["Línea CEN","Ganador por flete bajo",65,85.5,4.6,"Bajó volumen, efectividad media","y"],["Calendario Xoxoland","Ganador estacional",163,80.6,14.7,"Por debajo del promedio","y"],["Faja Shapeflex","Mayor exposición",404,85.3,19.3,"Riesgo confirmado a medias","y"],["Faja Shapewear Velora","Mayor exposición",153,78.7,29.4,"Riesgo confirmado","r"],["Faja Bella Shape","Mayor exposición",293,75.9,27.6,"Riesgo confirmado: la peor","r"],["Pijama Proveemoda","Combo por defecto",207,69.5,25.6,"Alarma: 3 de cada 10 vuelven","r"]];
+document.getElementById('ver').innerHTML=V.map(v=>`<tr><td><b>${esc(v[0])}</b></td><td>${esc(v[1])}</td><td class="n">${f(v[2])}</td><td class="n"><span class="pill ${cls(v[3])}">${d1(v[3])}%</span></td><td class="n">${d1(v[4])}%</td><td><span class="pill ${v[6]}">${esc(v[5])}</span></td></tr>`).join('');
+const bar=(n,s,e,dv,p,ef)=>{const t=e+dv+p;return `<div class="row"><span><b>${esc(n)}</b><small>${esc(s)}</small></span><div class="trk"><i class="e" style="width:${e/t*100}%"></i><i class="d" style="width:${dv/t*100}%"></i></div><span class="num" style="text-align:right"><span class="pill ${cls(ef)}">${d1(ef)}%</span></span></div>`};
+const P=[["Drenaje linfático","Línea Verde · $89.900",588,117,225],["Resveratrol F. Ordóñez","Vitalcom · $139.900",316,23,72],["Faja Shapeflex","MA&LU · $99.900",278,48,78],["Kit Glitter Drama","Provemax · $98.900",292,25,20],["Faja Bella Shape","MA&LU · $99.900",161,51,81],["Encaje","Elegida · $113.900",173,14,56],["Flex-A","Vitly · $139.900",174,9,21],["Vitaldrops Amua","Unmerco · $79.900",70,52,82],["Blusa Comfy","Void Moda · $99.900",141,15,46],["Pijama","Proveemoda · $129.900",107,47,53],["Regulador hormonal","Healthy Latam · $79.900",131,36,37],["Calendario Xoxoland","D&C Global · $278.800",112,27,24],["Vitaldrops","Unmerco · $79.900",56,29,76],["Cachetero levanta cola","Fajas Irene Pabón · $99.000",80,6,21],["Cámara de acción 8K","Que Ganga · $159.900",36,25,42],["Shilajit Ultra Potency","Bewe Global · $79.900",36,29,26],["Nutri Rizos","Kamgy JD · $109.900",71,1,9]];
+document.getElementById('prod').innerHTML=P.map(p=>bar(p[0],p[1],p[2],p[3],p[4],p[2]/(p[2]+p[3])*100)).join('');
+const K=[["Domina","867 guías",638,6,223],["TCC","463 guías",366,29,68],["Coordinadora","8.830 guías",6386,715,1729],["Envía","7.102 guías",4668,714,1720],["Servientrega","989 guías",544,89,356],["Inter Rapidísimo","14.704 guías",9619,1710,3375]];
+document.getElementById('car').innerHTML=K.map(p=>bar(p[0],p[1],p[2],p[3],p[4],p[2]/(p[2]+p[3])*100)).join('');
+const R=[["Elegida",327,93.0,"Encaje"],["Vitalcom Group",509,92.2,"Resveratrol"],["Inversiones M&R",173,91.1,""],["Ideo Team Ecommerce",266,90.2,""],["Vital Boost",177,88.5,"Hten"],["Fares Collective 2",460,87.8,""],["Mathisesports",304,86.7,""],["Prov Master",597,81.3,""],["Prendas Control CO",1403,81.3,"Fajas MA&LU"],["Haney",221,80.6,""],["Distribuidora Línea Verde",1127,77.5,"Drenaje, Shilajit"],["Unmerco",453,66.0,"Vitaldrops"],["Team G6",254,63.5,"Cámara 8K"]];
+document.getElementById('prov').innerHTML=R.map(r=>`<tr><td>${esc(r[0])}</td><td class="n">${f(r[1])}</td><td class="n"><span class="pill ${cls(r[2])}">${d1(r[2])}%</span></td><td>${esc(r[3])}</td></tr>`).join('');
+const T=[["Hasta $60.000","1.347 guías",791,69,487],["$60–90 mil","5.621 guías",3759,596,1266],["$90–120 mil","8.705 guías",5916,966,1823],["$120–160 mil","8.645 guías",5918,886,1841],["$160–220 mil","6.003 guías",4161,540,1302],["Más de $220 mil","2.634 guías",1676,206,752]];
+document.getElementById('tk').innerHTML=T.map(p=>bar(p[0],p[1],p[2],p[3],p[4],p[2]/(p[2]+p[3])*100)).join('');
+const Y=[["Ecuador","4.037 guías",2475,338,712],["Costa Rica","2.144 guías",838,157,1135],["Guatemala","3.030 guías",2024,759,237],["Rep. Dominicana","2.262 guías",1124,733,325]];
+document.getElementById('pais').innerHTML=Y.map(p=>bar(p[0],p[1],p[2],p[3],p[4],p[2]/(p[2]+p[3])*100)).join('');
+}
+</script>
+</body></html>
